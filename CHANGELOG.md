@@ -2,6 +2,50 @@
 
 > Generated automatically on release by git-cliff (`.github/workflows/release.yml`); dates in UTC; do not edit by hand.
 
+## [v1.4.1](https://github.com/mhagnumdw/vscode-easy-toggle-settings/compare/v1.4.0...v1.4.1) (2026-12-31)
+
+### Fixed
+
+- fix(changelog): don't end CHANGELOG.md with 2 blank lines ([973d29ec](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/973d29ecae6075df563b0292036b0e2d8c458dae))
+
+### Docs
+
+- docs(readme): replace retired marketplace badges ([#146](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/146)) ([b0028d7b](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/b0028d7b50b458fa1f73ce76c7806b768c4a5c7a))
+
+### CI/Build
+
+- ci(release): push the release commit and tag with git ([dfe12200](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/dfe122004268441e0d217b1b5e5e186921327dee))
+- ci(release): declare explicit permissions ([b61dd511](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/b61dd511cbe46e412413302da11ce4554f8892e6))
+- ci(release): read the version from env in run steps ([3dff1f1e](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/3dff1f1e1f7b5259d3faae4b570da5d39145694d))
+- ci(dependabot): wait 7 days before proposing updates ([5b65dc44](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/5b65dc444ad66193a750d8451eef4ddf949b7305))
+- ci(dependabot): update actions used by the composite action ([7234ab75](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/7234ab75af8ad0ed33d5923bb74b5cffe53472ae))
+- ci: drop --allow-star-activation from vsce package ([3b713848](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/3b7138488c117d3de04d35401456a5dbd638b799))
+
+### Other
+
+- chore(deps): bump @azure/msal-node and @azure/identity ([#140](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/140)) ([902f6760](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/902f676063d7c3538940f4b187477a67ad6d7d6d))
+- chore(deps): bump qs from 6.15.2 to 6.17.1 ([#138](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/138)) ([8d549f60](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/8d549f6038e494a19786e7f5ff1c7029a9f5cd9f))
+- chore(deps): bump serialize-javascript and @vscode/test-cli ([#144](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/144)) ([db225fc2](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/db225fc2db683e4288ca6ca215f686720f4f3cdf))
+- chore(deps-dev): bump ovsx from 1.2.0 to 1.5.0 ([#143](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/143)) ([c2d98353](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/c2d98353c58325bd8f70a16882ecc464d5da57b2))
+- chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 ([#141](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/141)) ([335abb5d](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/335abb5dbbb608241325cb2d77dc9848c530e841))
+- chore(deps-dev): bump fast-uri from 3.1.8 to 3.1.9 ([#137](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/137)) ([d7dda862](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/d7dda86264df044d8244306bddb4b233da357328))
+- chore(deps-dev): bump markdown-it from 14.3.2 to 14.3.3 ([#136](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/136)) ([e9aa8113](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/e9aa81137b940d5e6a14e8cf77fb5bad1711788f))
+- chore(deps-dev): bump follow-redirects from 1.16.0 to 1.16.1 ([#135](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/135)) ([7b9737c5](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/7b9737c5fab713ea9fe8682a3f87836016a7ee80))
+- chore(deps-dev): bump @vscode/test-cli from 0.0.12 to 0.0.15 ([#134](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/134)) ([18f0a7be](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/18f0a7be9fd920f5347706836478d9c9589edde3))
+- chore(deps-dev): bump ovsx from 1.1.1 to 1.2.0 ([#133](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/133)) ([bdaaf3fd](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/bdaaf3fd2b2b4cf542d39935f1716c5248c48d67))
+- chore(deps): ignore @types/node majors above the pinned Node version ([55b1e089](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/55b1e08906520522b71ec9a5ab2c9827e58289dd))
+- chore(deps-dev): bump @vscode/vsce from 3.7.1 to 4.0.0 ([#125](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/125)) ([582f111a](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/582f111a1e66201b964293fa88d183235c4e6826))
+- chore(deps-dev): bump eslint from 9.39.4 to 10.11.0 ([#127](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/127)) ([0d26fd73](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/0d26fd73c771f56a8f181175041d9567a207a4c3))
+- chore(deps-dev): bump @typescript-eslint/eslint-plugin ([#126](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/126)) ([97dfce92](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/97dfce92c4f281c5a35e7e0e470990db7b23d0c2))
+- chore(deps): bump codecov/codecov-action ([#129](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/129)) ([ad30ff44](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/ad30ff44063071d483bb5d50a09951defcf54b1a))
+- chore(deps-dev): bump ovsx from 1.0.2 to 1.1.1 ([#123](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/123)) ([80017f52](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/80017f5212f7c930e37ecccc2d879710c82e5628))
+- chore(deps): bump actions/setup-node in /.github/actions/common-tasks ([#121](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/121)) ([05b02663](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/05b02663fab308d6c98f6d40b5e895c5144d4e2d))
+- chore(deps): bump actions/upload-artifact ([#120](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/120)) ([6469e0a3](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/6469e0a377ebce7fd11824ab7ba9a8135f6cbe23))
+- chore(deps): bump codecov/codecov-action ([#119](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/119)) ([141ae3c6](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/141ae3c61222d65de3d07dbb590e4e926161ea21))
+- chore(deps): bump undici from 6.27.0 to 6.28.0 ([#111](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/111)) ([b4ad0dde](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/b4ad0dde1ec1765a035627642942a046e3512912))
+- chore(deps-dev): bump @humanfs/node from 0.16.6 to 0.16.8 ([#116](https://github.com/mhagnumdw/vscode-easy-toggle-settings/pull/116)) ([3001704f](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/3001704f47e1a0386c66cab6e00e39c132ae9462))
+- chore: update repository URLs to the renamed repo ([03c0a427](https://github.com/mhagnumdw/vscode-easy-toggle-settings/commit/03c0a42769718baae20861933febecfcf5b9f6bd))
+
 ## [v1.4.0](https://github.com/mhagnumdw/vscode-easy-toggle-settings/compare/v1.3.1...v1.4.0) (2026-09-15)
 
 ### Added
